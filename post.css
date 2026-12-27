@@ -1,0 +1,516 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.post-header {
+    height: 64px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #e4e7ec;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 28px;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+}
+
+.post-header h2 {
+    font-size: 20px;
+}
+
+.header-space {
+    width: 42px;
+}
+
+
+/* =====================================================
+   BACK BUTTON
+===================================================== */
+
+.back-button {
+    width: 42px;
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #f1f3f7;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.back-button:hover {
+    background: #e4e7ec;
+}
+
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.post-page {
+    width: min(850px, calc(100% - 30px));
+
+    margin: 30px auto 60px;
+}
+
+
+/* =====================================================
+   POST CONTAINER
+===================================================== */
+
+.post-container {
+    background: #ffffff;
+
+    border: 1px solid #e4e7ec;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow:
+            0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =====================================================
+   IMAGE
+===================================================== */
+
+.post-image-section {
+    width: 100%;
+
+    background: #f1f3f7;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.post-image-section img {
+    width: 100%;
+
+    max-height: 600px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+.post-no-image {
+    width: 100%;
+
+    height: 300px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 70px;
+
+    color: #94a3b8;
+}
+
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.post-content {
+    padding: 30px;
+}
+
+
+/* =====================================================
+   AUTHOR
+===================================================== */
+
+.post-author {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding-bottom: 22px;
+
+    border-bottom: 1px solid #edf0f4;
+
+    margin-bottom: 25px;
+}
+
+.author-avatar {
+    width: 52px;
+    height: 52px;
+
+    min-width: 52px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+            135deg,
+            #667eea,
+            #764ba2
+    );
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 21px;
+
+    font-weight: 700;
+
+    overflow: hidden;
+}
+
+.author-avatar img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.author-name {
+    font-size: 16px;
+
+    font-weight: 700;
+}
+
+.author-username {
+    margin-top: 4px;
+
+    color: #697386;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   TITLE
+===================================================== */
+
+.post-title {
+    font-size: 30px;
+
+    line-height: 1.3;
+
+    margin-bottom: 15px;
+}
+
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.post-description {
+    color: #4b5563;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+
+    margin-bottom: 25px;
+}
+
+
+/* =====================================================
+   SECTIONS
+===================================================== */
+
+.post-section {
+    margin-top: 25px;
+}
+
+.post-section h3 {
+    font-size: 16px;
+
+    margin-bottom: 12px;
+}
+
+
+/* =====================================================
+   TECH STACK
+===================================================== */
+
+.tech-container {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+.tech-tag {
+    background: #eef2ff;
+
+    color: #4053b5;
+
+    border: 1px solid #dce3ff;
+
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   LOOKING FOR
+===================================================== */
+
+.looking-for-box {
+    padding: 13px 15px;
+
+    background: #f8fafc;
+
+    border-left: 4px solid #2563eb;
+
+    color: #475569;
+
+    line-height: 1.5;
+
+    border-radius: 5px;
+}
+
+
+/* =====================================================
+   REPOSITORY
+===================================================== */
+
+.repo-button {
+    display: inline-block;
+
+    text-decoration: none;
+
+    background: #24292f;
+
+    color: #ffffff;
+
+    padding: 10px 16px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.repo-button:hover {
+    background: #000000;
+}
+
+
+/* =====================================================
+   DATE
+===================================================== */
+
+.post-date {
+    margin-top: 30px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #edf0f4;
+
+    color: #8a93a3;
+
+    font-size: 13px;
+}
+
+.post-date span:first-child {
+    margin-right: 5px;
+}
+
+
+/* =====================================================
+   ACTIONS
+===================================================== */
+
+.post-actions {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.action-button {
+    border: none;
+
+    padding: 11px 17px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.collaborate-button {
+    background: #2563eb;
+
+    color: white;
+}
+
+.collaborate-button:hover {
+    background: #1d4ed8;
+}
+
+.chat-button {
+    background: #eef0f4;
+
+    color: #374151;
+}
+
+.chat-button:hover {
+    background: #e1e4e9;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.loading-post {
+    background: #ffffff;
+
+    border: 1px solid #e4e7ec;
+
+    border-radius: 14px;
+
+    padding: 50px;
+
+    text-align: center;
+
+    color: #7b8494;
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.error-post {
+    background: #ffffff;
+
+    border: 1px solid #e4e7ec;
+
+    border-radius: 14px;
+
+    padding: 50px 30px;
+
+    text-align: center;
+}
+
+.error-post h2 {
+    margin-bottom: 10px;
+}
+
+.error-post p {
+    color: #697386;
+
+    margin-bottom: 20px;
+}
+
+.back-home-button {
+    border: none;
+
+    background: #2563eb;
+
+    color: white;
+
+    padding: 11px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .post-header {
+        padding: 0 15px;
+    }
+
+    .post-page {
+        width: calc(100% - 20px);
+
+        margin-top: 15px;
+    }
+
+    .post-content {
+        padding: 20px;
+    }
+
+    .post-title {
+        font-size: 24px;
+    }
+
+    .post-description {
+        font-size: 14px;
+    }
+
+    .post-actions {
+        flex-direction: column;
+    }
+
+    .action-button {
+        width: 100%;
+    }
+
+    .post-no-image {
+        height: 220px;
+    }
+}
